@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title-ipo desc-ipo">
+  <title id="title-ipo">Computer Hardware Architecture and IPO Cycle</title>
+  <desc id="desc-ipo">Block diagram showing Input devices feeding the CPU (Control Unit, ALU, Registers), connected to Primary Memory (RAM, ROM) and Secondary Storage (SSD, HDD), sending results to Output devices.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4338ca"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="540" rx="18" fill="#f8fafc"/>
+  <text x="480" y="42" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#0f172a">Computer Hardware Architecture &amp; IPO Cycle</text>
+  <text x="480" y="66" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#475569">Input → Process (CPU + Memory) → Output &amp; Persistent Storage</text>
+
+  <!-- Input Unit -->
+  <rect x="34" y="128" width="190" height="190" rx="14" fill="#e0e7ff" stroke="#4338ca" stroke-width="2.5"/>
+  <text x="129" y="160" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#312e81">INPUT UNIT</text>
+  <rect x="52" y="178" width="154" height="32" rx="7" fill="#ffffff" stroke="#a5b4fc"/>
+  <text x="129" y="199" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Keyboard &amp; Mouse</text>
+  <rect x="52" y="218" width="154" height="32" rx="7" fill="#ffffff" stroke="#a5b4fc"/>
+  <text x="129" y="239" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Scanner / Barcode</text>
+  <rect x="52" y="258" width="154" height="32" rx="7" fill="#ffffff" stroke="#a5b4fc"/>
+  <text x="129" y="279" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Mic / Webcam</text>
+
+  <!-- CPU Box -->
+  <rect x="305" y="96" width="350" height="225" rx="16" fill="#eef2ff" stroke="#4338ca" stroke-width="3"/>
+  <text x="480" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="800" fill="#312e81">CENTRAL PROCESSING UNIT (CPU)</text>
+
+  <rect x="325" y="144" width="146" height="92" rx="10" fill="#4338ca"/>
+  <text x="398" y="173" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Control Unit (CU)</text>
+  <text x="398" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#e0e7ff">Fetch &amp; Decode</text>
+  <text x="398" y="213" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#e0e7ff">Directs Data Signals</text>
+
+  <rect x="489" y="144" width="146" height="92" rx="10" fill="#0d9488"/>
+  <text x="562" y="173" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">ALU</text>
+  <text x="562" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#ccfbf1">Arithmetic (+, -, *, /)</text>
+  <text x="562" y="213" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#ccfbf1">Logic (&lt;, &gt;, ==, AND)</text>
+
+  <rect x="325" y="250" width="310" height="52" rx="9" fill="#ffffff" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="480" y="273" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Registers &amp; L1/L2 Cache</text>
+  <text x="480" y="291" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#475569">Fastest on-chip temporary storage during execution</text>
+
+  <!-- Output Unit -->
+  <rect x="736" y="128" width="190" height="190" rx="14" fill="#ccfbf1" stroke="#0d9488" stroke-width="2.5"/>
+  <text x="831" y="160" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#134e4a">OUTPUT UNIT</text>
+  <rect x="754" y="178" width="154" height="32" rx="7" fill="#ffffff" stroke="#5eead4"/>
+  <text x="831" y="199" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Monitor (Soft Copy)</text>
+  <rect x="754" y="218" width="154" height="32" rx="7" fill="#ffffff" stroke="#5eead4"/>
+  <text x="831" y="239" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Printer (Hard Copy)</text>
+  <rect x="754" y="258" width="154" height="32" rx="7" fill="#ffffff" stroke="#5eead4"/>
+  <text x="831" y="279" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Speakers / Projector</text>
+
+  <!-- Primary Memory -->
+  <rect x="210" y="382" width="250" height="124" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="335" y="410" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#78350f">PRIMARY MEMORY</text>
+  <text x="335" y="434" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">RAM (Volatile Main Memory)</text>
+  <text x="335" y="454" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Active OS &amp; running apps (lost on power off)</text>
+  <text x="335" y="479" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">ROM / Flash (Non-Volatile)</text>
+  <text x="335" y="497" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Stores BIOS / UEFI startup firmware</text>
+
+  <!-- Secondary Storage -->
+  <rect x="500" y="382" width="250" height="124" rx="14" fill="#e2e8f0" stroke="#475569" stroke-width="2.5"/>
+  <text x="625" y="410" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#0f172a">SECONDARY STORAGE</text>
+  <text x="625" y="434" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">NVMe SSD / SATA HDD</text>
+  <text x="625" y="454" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Permanent OS, software, &amp; user files</text>
+  <text x="625" y="479" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">USB Flash / Optical / Cloud</text>
+  <text x="625" y="497" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Portable &amp; archival backup media</text>
+
+  <!-- Arrows -->
+  <line x1="224" y1="215" x2="298" y2="215" stroke="#4338ca" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="261" y="204" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#4338ca">Raw Data</text>
+
+  <line x1="655" y1="215" x2="729" y2="215" stroke="#0d9488" stroke-width="3" marker-end="url(#arrow-teal)"/>
+  <text x="692" y="204" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#0d9488">Result</text>
+
+  <line x1="395" y1="322" x2="360" y2="375" stroke="#4338ca" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="318" y="355" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#312e81">Read / Write</text>
+
+  <line x1="463" y1="444" x2="494" y2="444" stroke="#0d9488" stroke-width="2.5" marker-start="url(#arrow-teal)" marker-end="url(#arrow-teal)"/>
+  <text x="580" y="355" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#334155">Load Programs into RAM</text>
+  <line x1="560" y1="322" x2="595" y2="375" stroke="#475569" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+</svg>

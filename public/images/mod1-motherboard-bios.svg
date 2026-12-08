@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title-mb desc-mb">
+  <title id="title-mb">Desktop Motherboard Components and Boot Sequence</title>
+  <desc id="desc-mb">Labeled motherboard layout showing CPU Socket, RAM DIMM slots, CMOS Battery, BIOS/UEFI chip, M.2 NVMe and SATA ports, ATX power, Rear I/O panel, and the 4-stage boot sequence.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4338ca"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="540" rx="18" fill="#f8fafc"/>
+  <text x="480" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#0f172a">Motherboard Anatomy &amp; BIOS/UEFI Boot Sequence</text>
+
+  <!-- PCB Board -->
+  <rect x="60" y="64" width="840" height="316" rx="16" fill="#0f2922" stroke="#14b8a6" stroke-width="3"/>
+  <text x="82" y="90" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#5eead4">MOTHERBOARD PCB (Printed Circuit Board)</text>
+
+  <!-- Rear I/O -->
+  <rect x="82" y="110" width="90" height="190" rx="8" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+  <text x="127" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#ffffff">REAR I/O</text>
+  <rect x="96" y="156" width="62" height="22" rx="4" fill="#2563eb"/>
+  <text x="127" y="171" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#fff">USB 3.0</text>
+  <rect x="96" y="186" width="62" height="22" rx="4" fill="#0284c7"/>
+  <text x="127" y="201" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#fff">HDMI/DP</text>
+  <rect x="96" y="216" width="62" height="24" rx="4" fill="#eab308"/>
+  <text x="127" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#111">RJ-45 LAN</text>
+  <rect x="96" y="248" width="62" height="22" rx="4" fill="#22c55e"/>
+  <text x="127" y="263" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#fff">Audio Jack</text>
+
+  <!-- CPU Socket -->
+  <rect x="235" y="106" width="165" height="145" rx="10" fill="#1e293b" stroke="#818cf8" stroke-width="2.5"/>
+  <rect x="262" y="132" width="110" height="92" rx="6" fill="#4338ca" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="317" y="173" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">CPU SOCKET</text>
+  <text x="317" y="193" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#e0e7ff">LGA / PGA + Cooler</text>
+
+  <!-- RAM Slots -->
+  <rect x="440" y="104" width="150" height="150" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="515" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#e0f2fe">RAM DIMM SLOTS</text>
+  <rect x="456" y="138" width="18" height="100" rx="3" fill="#38bdf8"/>
+  <rect x="484" y="138" width="18" height="100" rx="3" fill="#0284c7"/>
+  <rect x="512" y="138" width="18" height="100" rx="3" fill="#38bdf8"/>
+  <rect x="540" y="138" width="18" height="100" rx="3" fill="#0284c7"/>
+  <text x="515" y="248" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#bae6fd">DDR4 / DDR5 Dual Channel</text>
+
+  <!-- 24-Pin ATX Power -->
+  <rect x="632" y="104" width="120" height="72" rx="8" fill="#334155" stroke="#fbbf24" stroke-width="2"/>
+  <text x="692" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#fef3c7">24-Pin ATX</text>
+  <text x="692" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#fde68a">SMPS Main Power</text>
+
+  <!-- M.2 NVMe -->
+  <rect x="235" y="274" width="170" height="44" rx="7" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <text x="320" y="295" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#a7f3d0">M.2 NVMe SSD Slot</text>
+  <text x="320" y="311" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#6ee7b7">High-speed PCIe storage</text>
+
+  <!-- CMOS Battery -->
+  <circle cx="485" cy="306" r="34" fill="#cbd5e1" stroke="#f8fafc" stroke-width="3"/>
+  <text x="485" y="302" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#0f172a">CMOS</text>
+  <text x="485" y="317" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#334155">CR2032 3V</text>
+
+  <!-- BIOS Chip -->
+  <rect x="556" y="276" width="126" height="60" rx="8" fill="#312e81" stroke="#a5b4fc" stroke-width="2"/>
+  <text x="619" y="301" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#ffffff">BIOS / UEFI ROM</text>
+  <text x="619" y="320" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#c7d2fe">Firmware + POST</text>
+
+  <!-- SATA Ports -->
+  <rect x="720" y="256" width="144" height="84" rx="8" fill="#1e293b" stroke="#fb7185" stroke-width="2"/>
+  <text x="792" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#fecdd3">SATA Ports</text>
+  <text x="792" y="302" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#fda4af">Connect HDD / SSD</text>
+  <text x="792" y="320" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#ffe4e6">&amp; Optical Drives</text>
+
+  <!-- Boot Sequence Bar -->
+  <text x="480" y="410" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#0f172a">4-Step Computer Boot Sequence</text>
+
+  <rect x="60" y="426" width="185" height="84" rx="12" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/>
+  <text x="152" y="454" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="800" fill="#312e81">1. Power On (SMPS)</text>
+  <text x="152" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">CPU resets &amp; reads</text>
+  <text x="152" y="492" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">BIOS/UEFI ROM</text>
+
+  <line x1="248" y1="468" x2="275" y2="468" stroke="#4338ca" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="280" y="426" width="185" height="84" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="372" y="454" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="800" fill="#78350f">2. POST Check</text>
+  <text x="372" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Verifies RAM, GPU,</text>
+  <text x="372" y="492" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Keyboard &amp; Storage</text>
+
+  <line x1="468" y1="468" x2="495" y2="468" stroke="#4338ca" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="500" y="426" width="185" height="84" rx="12" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+  <text x="592" y="454" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="800" fill="#134e4a">3. Bootloader</text>
+  <text x="592" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Checks Boot Order</text>
+  <text x="592" y="492" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">(UEFI / MBR / GRUB)</text>
+
+  <line x1="688" y1="468" x2="715" y2="468" stroke="#4338ca" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="720" y="426" width="180" height="84" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="810" y="454" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="800" fill="#14532d">4. OS Kernel Loads</text>
+  <text x="810" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Windows / Linux</text>
+  <text x="810" y="492" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">loads into RAM</text>
+</svg>

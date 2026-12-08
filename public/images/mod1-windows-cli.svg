@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title-cli desc-cli">
+  <title id="title-cli">Windows Command Line Directory Tree and Redirection</title>
+  <desc id="desc-cli">Diagram illustrating the C:\ directory tree down to C:\COPA_Lab\Notes\readme.txt alongside key CMD commands and output redirection symbols.</desc>
+  <rect width="960" height="540" rx="18" fill="#f8fafc"/>
+  <text x="480" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#0f172a">Windows File Hierarchy &amp; CMD Command Breakdown</text>
+
+  <!-- Left: Folder Tree -->
+  <rect x="42" y="72" width="420" height="430" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="252" y="102" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#312e81">Hierarchical Directory Tree</text>
+
+  <rect x="74" y="124" width="160" height="42" rx="8" fill="#4338ca"/>
+  <text x="154" y="150" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#fff">C:\ (Root)</text>
+
+  <line x1="114" y1="166" x2="114" y2="395" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="114" y1="212" x2="155" y2="212" stroke="#64748b" stroke-width="2.5"/>
+  <rect x="155" y="190" width="215" height="42" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/>
+  <text x="262" y="216" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#1e1b4b">COPA_Lab\</text>
+
+  <line x1="190" y1="232" x2="190" y2="335" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="190" y1="274" x2="225" y2="274" stroke="#64748b" stroke-width="2.5"/>
+  <rect x="225" y="254" width="195" height="38" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+  <text x="322" y="278" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#134e4a">Notes\ (Subfolder)</text>
+
+  <line x1="255" y1="292" x2="255" y2="316" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="255" y1="316" x2="282" y2="316" stroke="#64748b" stroke-width="2.5"/>
+  <rect x="282" y="300" width="150" height="34" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="357" y="322" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#78350f">readme.txt</text>
+
+  <line x1="114" y1="395" x2="155" y2="395" stroke="#64748b" stroke-width="2.5"/>
+  <rect x="155" y="374" width="215" height="42" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="262" y="400" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#334155">Backup\ (XCOPY target)</text>
+
+  <rect x="74" y="438" width="356" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="252" y="458" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Absolute Path: C:\COPA_Lab\Notes\readme.txt</text>
+  <text x="252" y="474" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#475569">Use CD .. to move one level up | CD \ to jump to root</text>
+
+  <!-- Right: Commands & Redirection -->
+  <rect x="492" y="72" width="426" height="225" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="516" y="102" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#38bdf8">Internal vs External CMD Commands</text>
+  <text x="516" y="132" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#a7f3d0">INTERNAL (Built into cmd.exe):</text>
+  <text x="516" y="155" font-family="ui-monospace, monospace" font-size="12.5" fill="#e2e8f0">DIR, CD, MD/MKDIR, RD, COPY, DEL, REN, TYPE, CLS</text>
+  <text x="516" y="192" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#fde68a">EXTERNAL (Separate .exe/.com utilities):</text>
+  <text x="516" y="215" font-family="ui-monospace, monospace" font-size="12.5" fill="#e2e8f0">ATTRIB (+R/+H), XCOPY (/S /E), CHKDSK, TREE, FORMAT</text>
+  <text x="516" y="252" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#f9a8d4">WILDCARDS:</text>
+  <text x="516" y="274" font-family="ui-monospace, monospace" font-size="12.5" fill="#e2e8f0">* = many chars (COPY *.txt) | ? = 1 char (DIR note?.doc)</text>
+
+  <rect x="492" y="316" width="426" height="186" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="516" y="346" font-family="system-ui, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">Redirection &amp; Piping Operators</text>
+
+  <rect x="516" y="362" width="378" height="36" rx="7" fill="#e0e7ff"/>
+  <text x="530" y="385" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#312e81">&gt;   Overwrite file:  dir &gt; list.txt</text>
+
+  <rect x="516" y="406" width="378" height="36" rx="7" fill="#ccfbf1"/>
+  <text x="530" y="429" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#134e4a">&gt;&gt;  Append to file:  echo Done &gt;&gt; list.txt</text>
+
+  <rect x="516" y="450" width="378" height="36" rx="7" fill="#fef3c7"/>
+  <text x="530" y="473" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#78350f">|   Pipe output:     dir | findstr ".txt"</text>
+</svg>
